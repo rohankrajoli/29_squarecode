@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(240 10% 98%);
+  --foreground: hsl(215 28% 17%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(215 28% 17%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(215 28% 17%);
+  --primary: hsl(220 91% 56%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(215 28% 17%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(220 14% 96%);
+  --muted-foreground: hsl(215 16% 47%);
+  --accent: hsl(220 60% 50%);
+  --accent-foreground: hsl(0 0% 100%);
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(220 13% 91%);
+  --input: hsl(220 13% 91%);
+  --ring: hsl(220 91% 56%);
+  --chart-1: hsl(220 91% 56%);
+  --chart-2: hsl(160 84% 39%);
+  --chart-3: hsl(30 80% 55%);
+  --chart-4: hsl(120 60% 50%);
+  --chart-5: hsl(340 75% 55%);
+  --sidebar: hsl(0 0% 100%);
+  --sidebar-foreground: hsl(215 28% 17%);
+  --sidebar-primary: hsl(220 91% 56%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(220 60% 50%);
+  --sidebar-accent-foreground: hsl(0 0% 100%);
+  --sidebar-border: hsl(220 13% 91%);
+  --sidebar-ring: hsl(220 91% 56%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Inter', sans-serif;
+  --font-mono: 'Inter', monospace;
+  --radius: 0.75rem;
+  --shadow-2xs: 0px 1px 2px 0px hsl(220 43% 11% / 0.05);
+  --shadow-xs: 0px 1px 2px 0px hsl(220 43% 11% / 0.05);
+  --shadow-sm: 0px 1px 2px 0px hsl(220 43% 11% / 0.05), 0px 1px 3px 0px hsl(220 43% 11% / 0.1);
+  --shadow: 0px 1px 2px 0px hsl(220 43% 11% / 0.05), 0px 1px 3px 0px hsl(220 43% 11% / 0.1);
+  --shadow-md: 0px 2px 4px -1px hsl(220 43% 11% / 0.1), 0px 4px 8px -1px hsl(220 43% 11% / 0.1);
+  --shadow-lg: 0px 4px 6px -1px hsl(220 43% 11% / 0.1), 0px 8px 16px -1px hsl(220 43% 11% / 0.1);
+  --shadow-xl: 0px 8px 10px -1px hsl(220 43% 11% / 0.1), 0px 20px 25px -1px hsl(220 43% 11% / 0.1);
+  --shadow-2xl: 0px 25px 50px -12px hsl(220 43% 11% / 0.25);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(224 71% 4%);
+  --foreground: hsl(213 31% 91%);
+  --card: hsl(224 71% 4%);
+  --card-foreground: hsl(213 31% 91%);
+  --popover: hsl(224 71% 4%);
+  --popover-foreground: hsl(213 31% 91%);
+  --primary: hsl(220 91% 56%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(215 27% 32%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(223 47% 11%);
+  --muted-foreground: hsl(215 20% 65%);
+  --accent: hsl(216 34% 17%);
+  --accent-foreground: hsl(210 40% 98%);
+  --destructive: hsl(0 63% 31%);
+  --destructive-foreground: hsl(210 40% 98%);
+  --border: hsl(216 34% 17%);
+  --input: hsl(216 34% 17%);
+  --ring: hsl(216 34% 17%);
+  --chart-1: hsl(220 70% 50%);
+  --chart-2: hsl(160 60% 45%);
+  --chart-3: hsl(30 80% 55%);
+  --chart-4: hsl(280 65% 60%);
+  --chart-5: hsl(340 75% 55%);
+  --sidebar: hsl(224 71% 4%);
+  --sidebar-foreground: hsl(213 31% 91%);
+  --sidebar-primary: hsl(220 91% 56%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(216 34% 17%);
+  --sidebar-accent-foreground: hsl(210 40% 98%);
+  --sidebar-border: hsl(216 34% 17%);
+  --sidebar-ring: hsl(216 34% 17%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Inter', sans-serif;
+  --font-mono: 'Inter', monospace;
+  --radius: 0.75rem;
+  --shadow-2xs: 0px 1px 2px 0px hsl(220 43% 11% / 0.05);
+  --shadow-xs: 0px 1px 2px 0px hsl(220 43% 11% / 0.05);
+  --shadow-sm: 0px 1px 2px 0px hsl(220 43% 11% / 0.05), 0px 1px 3px 0px hsl(220 43% 11% / 0.1);
+  --shadow: 0px 1px 2px 0px hsl(220 43% 11% / 0.05), 0px 1px 3px 0px hsl(220 43% 11% / 0.1);
+  --shadow-md: 0px 2px 4px -1px hsl(220 43% 11% / 0.1), 0px 4px 8px -1px hsl(220 43% 11% / 0.1);
+  --shadow-lg: 0px 4px 6px -1px hsl(220 43% 11% / 0.1), 0px 8px 16px -1px hsl(220 43% 11% / 0.1);
+  --shadow-xl: 0px 8px 10px -1px hsl(220 43% 11% / 0.1), 0px 20px 25px -1px hsl(220 43% 11% / 0.1);
+  --shadow-2xl: 0px 25px 50px -12px hsl(220 43% 11% / 0.25);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Custom color utilities for the audit platform */
+.text-audit-success {
+  @apply text-emerald-600;
+}
+
+.text-audit-warning {
+  @apply text-orange-600;
+}
+
+.text-audit-error {
+  @apply text-red-600;
+}
+
+.bg-audit-success {
+  @apply bg-emerald-600;
+}
+
+.bg-audit-warning {
+  @apply bg-orange-600;
+}
+
+.bg-audit-error {
+  @apply bg-red-600;
+}
+
+.border-audit-success {
+  @apply border-emerald-200;
+}
+
+.border-audit-warning {
+  @apply border-orange-200;
+}
+
+.border-audit-error {
+  @apply border-red-200;
+}
+
+/* Progress bar colors */
+.progress-success .bg-primary {
+  @apply bg-emerald-600;
+}
+
+.progress-warning .bg-primary {
+  @apply bg-orange-600;
+}
+
+.progress-error .bg-primary {
+  @apply bg-red-600;
+}
